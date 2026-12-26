@@ -24,7 +24,7 @@ To play by typing orders from the command line: `python tools/partida.py a "SUR"
 | and data, named | 78,951 |
 | unidentified bytes | 0 |
 | instructions | 4,046 |
-| commented instructions | 1,605 (39.7%) |
+| commented instructions | 1,607 (39.7%) |
 | routines and labels | 628 |
 
 It has not been tested on a real MSX. The comments in the listings are in Spanish.

@@ -86,11 +86,11 @@ L 0xb42c coge_si_cabe Mira si cabe
 L 0xb441 dice_y_sigue Dice el mensaje L y sigue
 L 0xb452 o_autod Deja lo que nombra la orden
 L 0xb458 o_drop Deja el objeto A
-L 0xb47a o_autow Se pone lo que nombra la orden
+L 0xb47a o_autor Se quita lo que nombra la orden
 L 0xb488 no_lo_tienes
-L 0xb48f o_wear Se pone el objeto A
-L 0xb4b0 o_autor Se quita lo que nombra la orden
-L 0xb4bc o_remove Se quita el objeto A
+L 0xb48f o_remove Se quita el objeto A
+L 0xb4b0 o_autow Se pone lo que nombra la orden
+L 0xb4bc o_wear Se pone el objeto A
 L 0xb4e0 o_pause Espera A interrupciones, o una tecla
 L 0xb4e8 o_timeout
 L 0xb4f2 o_goto Va a la localidad A
@@ -487,15 +487,18 @@ C 0xb46d no lo tienes
 C 0xb46f aqui se queda
 C 0xb473 uno menos
 C 0xb476 "has dejado"
-C 0xb486 "no lo tienes puesto"
-C 0xb493 ya lo llevas
-C 0xb4a8 no se puede poner
-C 0xb4aa "te has puesto"
-C 0xb4b1 puesto?
-C 0xb4b9 "no lo tienes"
-C 0xb4d0 se puede quitar?
-C 0xb4d6 encima otra vez
-C 0xb4db "te has quitado"
+C 0xb47b primero puesto, y si no (0xFE), encima
+C 0xb486 "no lo llevas puesto"
+C 0xb493 lo llevas, pero no puesto
+C 0xb4a4 el objeto se puede quitar?
+C 0xb4a8 no
+C 0xb4aa "te has quitado"
+C 0xb4b1 primero encima, y si no, puesto
+C 0xb4b9 no lo tienes
+C 0xb4c9 ya esta puesto
+C 0xb4d0 se puede poner?
+C 0xb4d6 queda puesto
+C 0xb4db "te has puesto"
 C 0xb4f7 con un salto detras
 C 0xb4ff no hay tantos
 C 0xb511 dos bytes por texto
@@ -1029,7 +1032,6 @@ C 0xb458 apunta en las marcas 51 a 57 el objeto y lo que se sabe de el
 C 0xb48c el mensaje del sistema L, y se acaba
 C 0xb48f apunta en las marcas 51 a 57 el objeto y lo que se sabe de el
 C 0xb499 la 38: la localidad
-C 0xb4a4 C, el objeto se puede poner
 C 0xb4b3 busca el objeto que nombra la orden, por orden de sitios
 C 0xb4bc apunta en las marcas 51 a 57 el objeto y lo que se sabe de el
 C 0xb4c2 la 38: la localidad
@@ -1892,7 +1894,7 @@ L 0xb447 dice_y_sigue_1
 L 0xb44f dice_y_sigue_2
 L 0xb48a no_lo_tienes_1
 L 0xb48c no_lo_tienes_2
-L 0xb492 o_wear_1
+L 0xb492 o_remove_1
 L 0xb51d escribe_el_texto_n_1
 L 0xb52b o_destroy_1
 L 0xb564 o_plus_1

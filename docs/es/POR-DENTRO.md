@@ -24,7 +24,7 @@ Para jugar escribiendo órdenes desde la línea de comandos: `python tools/parti
 | y datos, con nombre | 78.951 |
 | bytes sin identificar | 0 |
 | instrucciones | 4.046 |
-| instrucciones comentadas | 1.605 (39,7 %) |
+| instrucciones comentadas | 1.607 (39,7 %) |
 | rutinas y etiquetas | 628 |
 
 No se ha probado en un MSX de verdad.

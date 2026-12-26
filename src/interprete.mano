@@ -85,11 +85,11 @@ L 0xb42c coge_si_cabe Mira si cabe
 L 0xb441 dice_y_sigue Dice el mensaje L y sigue
 L 0xb452 o_autod Deja lo que nombra la orden
 L 0xb458 o_drop Deja el objeto A
-L 0xb47a o_autow Se pone lo que nombra la orden
+L 0xb47a o_autor Se quita lo que nombra la orden
 L 0xb488 no_lo_tienes
-L 0xb48f o_wear Se pone el objeto A
-L 0xb4b0 o_autor Se quita lo que nombra la orden
-L 0xb4bc o_remove Se quita el objeto A
+L 0xb48f o_remove Se quita el objeto A
+L 0xb4b0 o_autow Se pone lo que nombra la orden
+L 0xb4bc o_wear Se pone el objeto A
 L 0xb4e0 o_pause Espera A interrupciones, o una tecla
 L 0xb4e8 o_timeout
 L 0xb4f2 o_goto Va a la localidad A
@@ -417,7 +417,6 @@ b431 cuantos llevas
 b437 ya no te caben mas
 b43b encima
 b46f aqui se queda
-b4d6 encima otra vez
 b4f7 con un salto detras
 b529 252: en ninguna parte
 b550 cambia uno por otro
@@ -573,7 +572,7 @@ cf3a trae trozos repetidos?
 = b47a |||||||"no lo tienes puesto"||
 = b492 |ya lo llevas|||||||||se puede poner?|||"te has puesto"|
 = b4b0 |puesto?|||||||
-= b4bf |||||||||||se puede quitar?|||||"te has quitado"|
+= b4bf |||||||||||se puede poner?|||||"te has puesto"|
 = b4fb ||no hay tantos|||
 = b50f |dos bytes por texto|||||||escribe||
 = b525 |||||||||
@@ -790,10 +789,8 @@ b3f0 el siguiente
 b3fe "no hay de eso"
 b41f no puedes con tanto peso
 b420 mas de 255
-b4a8 no se puede poner
-b4aa "te has puesto"
-b4d0 se puede quitar?
-b4db "te has quitado"
+b4d0 se puede poner?
+b4db "te has puesto"
 b546 su sitio
 b5dd se llevaba?
 b5e1 uno menos
@@ -852,7 +849,6 @@ b27b BC, sus ordenes
 b30d no ha tocado
 b3b8 en plural
 b44c el tope, y no hay mas
-b4b9 "no lo tienes"
 b7ea para el que venga despues
 b8a1 "en" o "de"
 bb0a donde esta cada uno
@@ -981,3 +977,13 @@ d0b1 las de toda la RAM
 d0b7 las del BASIC
 d0bd al interprete
 D 0xd0c0 0xd0c2 sobran Dos bytes de mas
+b47b primero puesto, y si no (0xFE), encima
+b486 "no lo llevas puesto"
+b493 lo llevas, pero no puesto
+b4a4 el objeto se puede quitar?
+b4a8 no
+b4aa "te has quitado"
+b4b1 primero encima, y si no, puesto
+b4b9 no lo tienes
+b4c9 ya esta puesto
+b4d6 queda puesto

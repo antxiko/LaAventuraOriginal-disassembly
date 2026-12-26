@@ -708,26 +708,26 @@ o_drop:		; Deja el objeto A
 	dec (ix+001h)		;b473   ; uno menos
 	ld l,027h		;b476   ; "has dejado"
 	jr dice_y_sigue		;b478
-o_autow:		; Se pone lo que nombra la orden
+o_autor:		; Se quita lo que nombra la orden
 	push bc			;b47a
-	ld a,0fdh		;b47b
+	ld a,0fdh		;b47b   ; primero puesto, y si no (0xFE), encima
 	ld b,0feh		;b47d
 	call busca_en_dos_sitios_1		;b47f
 	pop bc			;b482
 	dec bc			;b483
-	jr nz,o_wear_1		;b484
-	ld l,017h		;b486   ; "no lo tienes puesto"
+	jr nz,o_remove_1		;b484
+	ld l,017h		;b486   ; "no lo llevas puesto"
 no_lo_tienes:
 	jr c,no_lo_tienes_2		;b488
 no_lo_tienes_1:
 	ld l,008h		;b48a
 no_lo_tienes_2:
 	jp dice_y_acaba		;b48c   ; el mensaje del sistema L, y se acaba
-o_wear:		; Se pone el objeto A
+o_remove:		; Se quita el objeto A
 	call este_es_el_objeto		;b48f   ; apunta en las marcas 51 a 57 el objeto y lo que se sabe de el
-o_wear_1:
+o_remove_1:
 	ld a,(de)			;b492
-	ld l,032h		;b493   ; ya lo llevas
+	ld l,032h		;b493   ; lo llevas, pero no puesto
 	cp 0feh		;b495
 	jr z,no_lo_tienes_2		;b497
 	cp (ix+026h)		;b499   ; la 38: la localidad
@@ -735,37 +735,37 @@ o_wear_1:
 	ld l,017h		;b49e
 	cp 0fdh		;b4a0
 	jr nz,no_lo_tienes_2		;b4a2
-	call se_puede_poner		;b4a4   ; C, el objeto se puede poner
+	call se_puede_poner		;b4a4   ; el objeto se puede quitar?
 	inc l			;b4a7
-	jr nc,no_lo_tienes_2		;b4a8   ; no se puede poner
-	ld l,026h		;b4aa   ; "te has puesto"
+	jr nc,no_lo_tienes_2		;b4a8   ; no
+	ld l,026h		;b4aa   ; "te has quitado"
 	ld h,02ah		;b4ac
 	jr coge_si_cabe_1		;b4ae
-o_autor:		; Se quita lo que nombra la orden
+o_autow:		; Se pone lo que nombra la orden
 	push bc			;b4b0
-	ld b,0fdh		;b4b1   ; puesto?
+	ld b,0fdh		;b4b1   ; primero encima, y si no, puesto
 	call busca_en_dos_sitios		;b4b3   ; busca el objeto que nombra la orden, por orden de sitios
 	pop bc			;b4b6
 	ld l,01ch		;b4b7
-	jr z,no_lo_tienes		;b4b9   ; "no lo tienes"
+	jr z,no_lo_tienes		;b4b9   ; no lo tienes
 	dec bc			;b4bb
-o_remove:		; Se quita el objeto A
+o_wear:		; Se pone el objeto A
 	call este_es_el_objeto		;b4bc   ; apunta en las marcas 51 a 57 el objeto y lo que se sabe de el
 	ld a,(de)			;b4bf
 	ld l,031h		;b4c0
 	cp (ix+026h)		;b4c2   ; la 38: la localidad
 	jr z,no_lo_tienes_2		;b4c5
 	ld l,01dh		;b4c7
-	cp 0fdh		;b4c9
+	cp 0fdh		;b4c9   ; ya esta puesto
 	jr z,no_lo_tienes_2		;b4cb
 	dec l			;b4cd
 	jr c,no_lo_tienes_2		;b4ce
-	call se_puede_poner		;b4d0   ; se puede quitar?
+	call se_puede_poner		;b4d0   ; se puede poner?
 	jr nc,no_lo_tienes_2		;b4d3
 	ex de,hl			;b4d5
-	ld (hl),0fdh		;b4d6   ; encima otra vez
+	ld (hl),0fdh		;b4d6   ; queda puesto
 	dec (ix+001h)		;b4d8   ; cuantos objetos se llevan
-	ld l,025h		;b4db   ; "te has quitado"
+	ld l,025h		;b4db   ; "te has puesto"
 	jp dice_y_sigue		;b4dd   ; dice el mensaje L y sigue
 o_pause:		; Espera A interrupciones, o una tecla
 	ld e,a			;b4e0
