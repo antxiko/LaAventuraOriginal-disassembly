@@ -1,0 +1,169 @@
+{
+ "version": [
+  1,
+  21
+ ],
+ "blocks": [
+  {
+   "id": 53,
+   "head": "5453582e5249505045522020202020200f0000006d616b655453582076302e382e3162",
+   "info": "META TSX.RIPPER = makeTSX v0.8.1b"
+  },
+  {
+   "id": 53,
+   "head": "5453582e4c4f414420202020202020200900000052554e224341533a22",
+   "info": "META TSX.LOAD = RUN\"CAS:\""
+  },
+  {
+   "id": 53,
+   "head": "544f5345432e4e414d452020202020204d0000004176656e74757261204f726967696e616c2c204c6120283139383929284176656e7475726173204144292845532928536964652041295b215d5b52554e274341532d275d5b76302e382e31625d",
+   "info": "META TOSEC.NAME = Aventura Original, La (1989)(Aventuras AD)(ES)(Side A)[!][RUN'CAS-'][v0.8.1b]"
+  },
+  {
+   "id": 50,
+   "head": "510009001e4176656e74757261204f726967696e616c2c204c61202873696465204129010744696e616d6963020c4176656e747572617320414403043139383904026573050467616d6506012d07012d08012d",
+   "info": "ARCHIVE 0x00=Aventura Original, La (side A) | 0x01=Dinamic | 0x02=Aventuras AD | 0x03=1989 | 0x04=es | 0x05=game | 0x06=- | 0x07=- | 0x08=-"
+  },
+  {
+   "id": 75,
+   "head": "6d04f8027f7cf105f8022454",
+   "info": "KCS  pause=1133ms pilot=31871x760T bit0=1521T bit1=760T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "pone": "eaeaeaeaeaeaeaeaeaea61766f723120"
+  },
+  {
+   "id": 75,
+   "head": "0803d602ff1dad05d6022454",
+   "info": "KCS  pause=776ms pilot=7679x726T bit0=1453T bit1=726T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "que": "cargador",
+   "numero": 1
+  },
+  {
+   "id": 75,
+   "head": "cd04f902817cf305f9022454",
+   "info": "KCS  pause=1229ms pilot=31873x761T bit0=1523T bit1=761T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "pone": "eaeaeaeaeaeaeaeaeaea61766f723120"
+  },
+  {
+   "id": 75,
+   "head": "2803d602ff1dac05d6022454",
+   "info": "KCS  pause=808ms pilot=7679x726T bit0=1452T bit1=726T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "que": "cargador",
+   "numero": 2
+  },
+  {
+   "id": 18,
+   "head": "c106b603",
+   "info": "PURETONE 950 pulsos x 1729T"
+  },
+  {
+   "id": 32,
+   "head": "1300",
+   "info": "PAUSE 19ms"
+  },
+  {
+   "id": 18,
+   "head": "9206b642",
+   "info": "PURETONE 17078 pulsos x 1682T"
+  },
+  {
+   "id": 32,
+   "head": "5d02",
+   "info": "PAUSE 605ms"
+  },
+  {
+   "id": 75,
+   "head": "9504d502bf6fab05d5022454",
+   "info": "KCS  pause=1173ms pilot=28607x725T bit0=1451T bit1=725T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "pone": "d0d0d0d0d0d0d0d0d0d0613020202020"
+  },
+  {
+   "id": 75,
+   "head": "0103d502fe1dab05d5022454",
+   "info": "KCS  pause=769ms pilot=7678x725T bit0=1451T bit1=725T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "que": "fichero",
+   "direcciones": [
+    40600,
+    47871,
+    40600
+   ]
+  },
+  {
+   "id": 75,
+   "head": "9604f8028d7cf105f8022454",
+   "info": "KCS  pause=1174ms pilot=31885x760T bit0=1521T bit1=760T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "pone": "d0d0d0d0d0d0d0d0d0d0613120202020"
+  },
+  {
+   "id": 75,
+   "head": "0203d402fe1da905d4022454",
+   "info": "KCS  pause=770ms pilot=7678x724T bit0=1449T bit1=724T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "que": "fichero",
+   "direcciones": [
+    36864,
+    37023,
+    36864
+   ]
+  },
+  {
+   "id": 75,
+   "head": "9304f802897cf105f8022454",
+   "info": "KCS  pause=1171ms pilot=31881x760T bit0=1521T bit1=760T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "pone": "d0d0d0d0d0d0d0d0d0d0613220202020"
+  },
+  {
+   "id": 75,
+   "head": "0503d402ff1da905d4022454",
+   "info": "KCS  pause=773ms pilot=7679x724T bit0=1449T bit1=724T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "que": "fichero",
+   "direcciones": [
+    36280,
+    50276,
+    47246
+   ]
+  },
+  {
+   "id": 75,
+   "head": "9604f8028b7cf105f8022454",
+   "info": "KCS  pause=1174ms pilot=31883x760T bit0=1521T bit1=760T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "pone": "d0d0d0d0d0d0d0d0d0d0413320202020"
+  },
+  {
+   "id": 75,
+   "head": "0403d402ff1da905d4022454",
+   "info": "KCS  pause=772ms pilot=7679x724T bit0=1449T bit1=724T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "que": "fichero",
+   "direcciones": [
+    35768,
+    55613,
+    52583
+   ]
+  },
+  {
+   "id": 75,
+   "head": "9704fa02817cf405fa022454",
+   "info": "KCS  pause=1175ms pilot=31873x762T bit0=1524T bit1=762T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "pone": "d0d0d0d0d0d0d0d0d0d0413420202020"
+  },
+  {
+   "id": 75,
+   "head": "3d05d502fe1dab05d5022454",
+   "info": "KCS  pause=1341ms pilot=7678x725T bit0=1451T bit1=725T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "que": "fichero",
+   "direcciones": [
+    45056,
+    53441,
+    53424
+   ]
+  },
+  {
+   "id": 18,
+   "head": "a0065903",
+   "info": "PURETONE 857 pulsos x 1696T"
+  },
+  {
+   "id": 32,
+   "head": "0000",
+   "info": "PAUSE 0ms"
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+# La primera parte. Una orden por linea; las que empiezan por almohadilla son notas.
+# Tres cosas del valle: la botella, las botas para el enano y la pila
+S
+S
+S
+S
+COGER BOTELLA
+N
+N
+N
+E
+E
+S
+S
+S
+S
+COGER BOTAS
+N
+N
+N
+N
+O
+NO
+N
+E
+E
+S
+COGER PILA
+N
+E
+N
+# El enano quiere ser mas alto: hay que darle las botas la primera vez, o se tira al volcan
+DAR BOTAS AL ENANO
+COGER LINTERNA
+METER PILA
+ENCENDER LINTERNA
+S
+S
+O
+S
+S
+SUBIR
+EXAMINAR ARBOL
+AGITAR RAMA
+BAJAR
+COGER LLAVE
+N
+S
+NO
+E
+# El pozo de la cabana
+BAJAR
+EXAMINAR CHARCO
+COGER MONEDA
+SUBIR
+O
+S
+E
+E
+S
+# Elfito llora en el bosque: hay que verlo con luz y llevarlo a su casa, la Gran Caverna
+EXAMINAR ELFO
+DECIR A ELFITO "SIGUEME"
+DECIR A ELFITO "SIGUEME"
+N
+O
+O
+S
+S
+ABRIR CANDADO
+QUITAR CANDADO
+ABRIR REJA
+N
+N
+E
+COGER TORTILLA
+O
+LLENAR BOTELLA
+S
+S
+ENTRAR

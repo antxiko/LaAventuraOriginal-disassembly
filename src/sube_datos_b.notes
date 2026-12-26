@@ -1,0 +1,12 @@
+# Generado por tools/anota.py a partir de src/*.mano. No se edita.
+B 0xd084 El final del fichero: el cargador lo llama con USR en cuanto BLOAD acaba, y lleva a su sitio lo que se acaba de cargar.
+D 0xd083 0xd084 sobra_antes Un byte que no se copia
+L 0xd084 sube_datos_b La base de datos, a 0x0100
+D 0xd0a1 0xd0a3 sobran Dos bytes de mas
+C 0xd085 las ranuras con toda la RAM (0xFA77)
+C 0xd08a y las subranuras (0xFA76)
+C 0xd090 donde ha cargado
+C 0xd093 donde va
+C 0xd096 cuanto
+C 0xd09b las ranuras del BASIC
+C 0xd099 copia 20099 bytes

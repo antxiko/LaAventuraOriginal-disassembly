@@ -1,0 +1,56 @@
+# Generado por tools/anota.py a partir de src/*.mano. No se edita.
+B 0x9e98 ===== LA PANTALLA DE CARGA =====
+B 0x9e98 Viene como en el Spectrum, 6144 bytes de puntos y 768 de colores, y se pasa al MSX casilla a casilla, un tercio cada vez.
+L 0x9e98 ensena_portada
+D 0x9ec9 0x9ecd por_donde Por donde van los puntos y los colores
+F 0x9ec9 w1
+L 0x9ecd un_tercio
+L 0x9edb una_fila
+L 0x9ef6 puntos_de_la_fila Ocho lineas por casilla: en el Spectrum estan a 256 bytes una de otra
+L 0x9efa ocho_lineas
+L 0x9f06 sigue_la_fila
+L 0x9f1a colores_de_la_fila Cada color del Spectrum, por la tabla 0x9F80
+L 0x9f2d un_color
+L 0x9f37 ocho_veces
+D 0x9f44 0x9f80 resto No se ha visto que lo use nadie: trozos de codigo como el de arriba
+F 0x9f44 16
+D 0x9f80 0xa000 colores_msx El color del MSX para cada uno de los 128 colores del Spectrum
+F 0x9f80 16
+D 0xa000 0xb800 puntos Los puntos, en el orden del Spectrum
+F 0xa000 32
+D 0xb800 0xbb00 colores Los colores del Spectrum, 32 por fila
+F 0xb800 32
+C 0x9e98 SCREEN 2
+C 0x9e9b el primer tercio
+C 0x9ea1 los colores
+C 0x9eaa el segundo
+C 0x9eb9 y el tercero
+C 0x9ed1 de la memoria a la VRAM
+C 0x9ed6 32 casillas por fila
+C 0x9ed9 ocho filas
+C 0x9ee1 la mitad baja de la direccion
+C 0x9ee2 para escribir
+C 0x9ee6 los colores estan 0x2000 mas arriba
+C 0x9ee9 a la instruccion de 0x9F1A
+C 0x9eef 32 casillas
+C 0x9ef8 ocho lineas
+C 0x9efb la linea de abajo
+C 0x9efc a la VRAM
+C 0x9f0c la fila siguiente
+C 0x9f10 32 mas alla
+C 0x9f14 la fila de abajo, en la VRAM
+C 0x9f1a la direccion la pone 0x9EE9
+C 0x9f24 los colores del Spectrum
+C 0x9f29 la tabla
+C 0x9f2e el color, dentro de la instruccion siguiente
+C 0x9f31 el numero lo pone 0x9F2E
+C 0x9f35 ocho lineas del mismo color
+C 0x9f37 a la VRAM
+C 0x9f39 una espera para el VDP
+C 0x9f40 por donde va
+C 0x9edf la direccion de la VRAM
+C 0x9ee4 la direccion de la VRAM
+C 0x9ef1 ocho lineas por casilla
+C 0x9f06 cada color del Spectrum, por la tabla 0x9F80
+C 0x9f1f la direccion de la VRAM
+C 0x9f22 la direccion de la VRAM

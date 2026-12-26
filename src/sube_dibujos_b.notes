@@ -1,0 +1,12 @@
+# Generado por tools/anota.py a partir de src/*.mano. No se edita.
+B 0xc31e El final del fichero: el cargador lo llama con USR en cuanto BLOAD acaba, y lleva a su sitio lo que se acaba de cargar.
+D 0xc31d 0xc31e sobra_antes Este byte tambien se copia, a 0xB000, y lo pisa el interprete
+L 0xc31e sube_dibujos_b Los dibujos, hasta 0xB000
+D 0xc33b 0xc33d sobran Dos bytes de mas
+C 0xc31f las ranuras con toda la RAM (0xFA77)
+C 0xc324 y las subranuras (0xFA76)
+C 0xc32a donde ha cargado
+C 0xc32d donde va
+C 0xc330 cuanto
+C 0xc335 las ranuras del BASIC
+C 0xc333 copia 17182 bytes

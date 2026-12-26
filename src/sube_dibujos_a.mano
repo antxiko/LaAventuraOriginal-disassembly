@@ -1,0 +1,10 @@
+B 0xcd67 El final del fichero: el cargador lo llama con USR en cuanto BLOAD acaba, y lleva a su sitio lo que se acaba de cargar.
+D 0xcd66 0xcd67 sobra_antes Un byte que no se copia
+L 0xcd67 sube_dibujos_a Los dibujos, hasta 0xAFFF
+cd68 las ranuras con toda la RAM (0xFA77)
+cd6d y las subranuras (0xFA76)
+cd73 donde ha cargado
+cd76 donde va
+cd79 cuanto
+cd7e las ranuras del BASIC
+D 0xcd84 0xcd86 sobran Dos bytes de mas

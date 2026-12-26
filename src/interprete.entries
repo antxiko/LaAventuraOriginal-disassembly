@@ -1,0 +1,122 @@
+0xB000  # el arranque de la cinta salta aqui
+0xB2B5  # tabla de ordenes 0xB9D8: AT
+0xB2BC  # tabla de ordenes 0xB9D8: NOTAT
+0xB2C3  # tabla de ordenes 0xB9D8: ATGT
+0xB2CC  # tabla de ordenes 0xB9D8: ATLT
+0xB2D5  # tabla de ordenes 0xB9D8: PRESENT
+0xB2E1  # tabla de ordenes 0xB9D8: ABSENT
+0xB2ED  # tabla de ordenes 0xB9D8: WORN
+0xB2F4  # tabla de ordenes 0xB9D8: NOTWORN
+0xB2FB  # tabla de ordenes 0xB9D8: CARRIED
+0xB302  # tabla de ordenes 0xB9D8: NOTCARR
+0xB309  # tabla de ordenes 0xB9D8: CHANCE
+0xB311  # tabla de ordenes 0xB9D8: ZERO
+0xB317  # tabla de ordenes 0xB9D8: NOTZERO
+0xB320  # tabla de ordenes 0xB9D8: EQ
+0xB338  # tabla de ordenes 0xB9D8: GT
+0xB33F  # tabla de ordenes 0xB9D8: LT
+0xB348  # tabla de ordenes 0xB9D8: ADJECT1
+0xB350  # tabla de ordenes 0xB9D8: ADVERB
+0xB364  # tabla de ordenes 0xB9D8: SFX
+0xB367  # tabla de ordenes 0xB9D8: DESC
+0xB36F  # tabla de ordenes 0xB9D8: QUIT
+0xB90C  # tabla de ordenes 0xB9D8: END
+0xB38B  # tabla de ordenes 0xB9D8: DONE
+0xB393  # tabla de ordenes 0xB9D8: OK
+0xB397  # tabla de ordenes 0xB9D8: ANYKEY
+0xB96A  # tabla de ordenes 0xB9D8: SAVE
+0xB993  # tabla de ordenes 0xB9D8: LOAD
+0xB39F  # tabla de ordenes 0xB9D8: TURNS
+0xB3C5  # tabla de ordenes 0xB9D8: SCORE
+0xB3D5  # tabla de ordenes 0xB9D8: CLS
+0xB3DB  # tabla de ordenes 0xB9D8: DROPALL
+0xB3F3  # tabla de ordenes 0xB9D8: AUTOG
+0xB452  # tabla de ordenes 0xB9D8: AUTOD
+0xB4B0  # tabla de ordenes 0xB9D8: AUTOW
+0xB47A  # tabla de ordenes 0xB9D8: AUTOR
+0xB4E0  # tabla de ordenes 0xB9D8: PAUSE
+0xB4E8  # tabla de ordenes 0xB9D8: TIMEOUT
+0xB4F2  # tabla de ordenes 0xB9D8: GOTO
+0xB4F7  # tabla de ordenes 0xB9D8: MESSAGE
+0xB48F  # tabla de ordenes 0xB9D8: REMOVE
+0xB404  # tabla de ordenes 0xB9D8: GET
+0xB458  # tabla de ordenes 0xB9D8: DROP
+0xB4BC  # tabla de ordenes 0xB9D8: WEAR
+0xB522  # tabla de ordenes 0xB9D8: DESTROY
+0xB532  # tabla de ordenes 0xB9D8: CREATE
+0xB53E  # tabla de ordenes 0xB9D8: SWAP
+0xB5B3  # tabla de ordenes 0xB9D8: PLACE
+0xB552  # tabla de ordenes 0xB9D8: SET
+0xB556  # tabla de ordenes 0xB9D8: CLEAR
+0xB561  # tabla de ordenes 0xB9D8: PLUS
+0xB56B  # tabla de ordenes 0xB9D8: MINUS
+0xB576  # tabla de ordenes 0xB9D8: LET
+0xB58E  # tabla de ordenes 0xB9D8: NEWLINE
+0xB593  # tabla de ordenes 0xB9D8: PRINT
+0xB506  # tabla de ordenes 0xB9D8: SYSMESS
+0xB599  # tabla de ordenes 0xB9D8: ISAT
+0xB5F1  # tabla de ordenes 0xB9D8: COPYOF
+0xB5D3  # tabla de ordenes 0xB9D8: COPYOO
+0xB5C9  # tabla de ordenes 0xB9D8: COPYFO
+0xB5F0  # tabla de ordenes 0xB9D8: COPYFF
+0xB613  # tabla de ordenes 0xB9D8: LISTOBJ
+0xB620  # tabla de ordenes 0xB9D8: EXTERN
+0xB930  # tabla de ordenes 0xB9D8: RAMSAVE
+0xB940  # tabla de ordenes 0xB9D8: RAMLOAD
+0xB628  # tabla de ordenes 0xB9D8: BEEP
+0xB62B  # tabla de ordenes 0xB9D8: PAPER
+0xB638  # tabla de ordenes 0xB9D8: INK
+0xB64C  # tabla de ordenes 0xB9D8: BORDER
+0xB355  # tabla de ordenes 0xB9D8: PREP
+0xB35A  # tabla de ordenes 0xB9D8: NOUN2
+0xB35F  # tabla de ordenes 0xB9D8: ADJECT2
+0xB607  # tabla de ordenes 0xB9D8: ADD
+0xB60D  # tabla de ordenes 0xB9D8: SUB
+0xB660  # tabla de ordenes 0xB9D8: PARSE
+0xB66F  # tabla de ordenes 0xB9D8: LISTAT
+0xB67D  # tabla de ordenes 0xB9D8: PROCESS
+0xB327  # tabla de ordenes 0xB9D8: SAME
+0xB4FB  # tabla de ordenes 0xB9D8: MES
+0xB782  # tabla de ordenes 0xB9D8: WINDOW
+0xB32C  # tabla de ordenes 0xB9D8: NOTEQ
+0xB333  # tabla de ordenes 0xB9D8: NOTSAME
+0xB6B6  # tabla de ordenes 0xB9D8: MODE
+0xB78A  # tabla de ordenes 0xB9D8: WINAT
+0xB6C5  # tabla de ordenes 0xB9D8: TIME
+0xB70F  # tabla de ordenes 0xB9D8: PICTURE
+0xB7BA  # tabla de ordenes 0xB9D8: DOALL
+0xB6CF  # tabla de ordenes 0xB9D8: PROMPT
+0xB6D5  # tabla de ordenes 0xB9D8: GRAPHIC
+0xB5A6  # tabla de ordenes 0xB9D8: ISNOTAT
+0xB815  # tabla de ordenes 0xB9D8: WEIGH
+0xB83A  # tabla de ordenes 0xB9D8: PUTIN
+0xB87C  # tabla de ordenes 0xB9D8: TAKEOUT
+0xB7B3  # tabla de ordenes 0xB9D8: NEWTEXT
+0xB6ED  # tabla de ordenes 0xB9D8: ABILITY
+0xB822  # tabla de ordenes 0xB9D8: WEIGHT
+0xB829  # tabla de ordenes 0xB9D8: RANDOM
+0xB6F8  # tabla de ordenes 0xB9D8: INPUT
+0xB737  # tabla de ordenes 0xB9D8: SAVEAT
+0xB74B  # tabla de ordenes 0xB9D8: BACKAT
+0xB762  # tabla de ordenes 0xB9D8: PRINTAT
+0xB8BA  # tabla de ordenes 0xB9D8: WHATO
+0xB8C4  # tabla de ordenes 0xB9D8: RESET
+0xB5C0  # tabla de ordenes 0xB9D8: PUTO
+0xB8F1  # tabla de ordenes 0xB9D8: NOTDONE
+0xB833  # tabla de ordenes 0xB9D8: AUTOP
+0xB862  # tabla de ordenes 0xB9D8: AUTOT
+0xB8F9  # tabla de ordenes 0xB9D8: MOVE
+0xB79F  # tabla de ordenes 0xB9D8: WINSIZE
+0xB6AC  # tabla de ordenes 0xB9D8: REDO
+0xB005  # EXTERN
+0xCA47  # tabla de dibujo 0xCA37
+0xCA58  # tabla de dibujo 0xCA37
+0xCAA6  # tabla de dibujo 0xCA37
+0xCB40  # tabla de dibujo 0xCA37
+0xCB94  # tabla de dibujo 0xCA37
+0xCC1A  # tabla de dibujo 0xCA37
+0xCC2E  # tabla de dibujo 0xCA37
+0xCC55  # tabla de dibujo 0xCA37
+0xB012  # error D: se salta desde las ordenes
+0xCA1A  # nadie la llama: seria para saltar un byte
+0xD0B0  # el BLOAD ,R del cargador arranca aqui
